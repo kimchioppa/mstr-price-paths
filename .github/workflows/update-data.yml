@@ -1,0 +1,78 @@
+name: Update data and deploy
+
+# Prices: every 15 minutes during US market hours, every 3 hours otherwise (Bitcoin trades 24/7).
+# Full rebuild (history, back-tests, the 1,000,000-path run, scenarios and swings, parity, page): every Tuesday, or on demand.
+# The site is deployed by this workflow (Settings -> Pages -> Source: GitHub Actions), so price
+# updates go live without a commit; only the weekly rebuild commits its results.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "*/15 13-21 * * 1-5"
+    - cron: "7 */3 * * *"
+    - cron: "41 6 * * 2"
+  workflow_dispatch:
+    inputs:
+      rebuild:
+        description: "Rebuild history and rerun the model"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Full rebuild
+        if: github.event.schedule == '41 6 * * 2' || inputs.rebuild
+        run: |
+          python scripts/update_data.py --rebuild
+          python analysis/build_dataset.py
+          python analysis/backtest.py
+          cd analysis && python factors.py && python needle.py && python accuracy.py && python backtest6.py && python tailcheck.py && python run6.py && cd ..
+          python scripts/build_page.py
+          node tests/parity6.mjs && python tests/parity6.py && python tests/test_policy.py
+          python scripts/build_page.py
+          git config user.name "data-bot"
+          git config user.email "data-bot@users.noreply.github.com"
+          git add -A data results index.html dist tests/js6.json
+          git diff --cached --quiet || git commit -m "Model rebuild $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+      - name: Latest prices
+        run: python scripts/update_data.py
+      - name: Assemble site
+        run: |
+          mkdir -p _site/data
+          cp index.html page/og.jpg _site/
+          cp data/latest.json data/bundle.json _site/data/
+          touch _site/.nojekyll
+          # share cards need an absolute image URL
+          SITE="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+          sed -i "s#content=\"og.jpg\"#content=\"${SITE}og.jpg\"#g" _site/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
