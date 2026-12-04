@@ -1,0 +1,955 @@
+{
+ "scorecard": [
+  {
+   "factor": "Nasdaq-100",
+   "group": "Equities",
+   "signal": "13-week return",
+   "freq": "weekly",
+   "btc": {
+    "co": 0.47,
+    "co_p": 0.0,
+    "pr": 0.096,
+    "pr_p": 0.723,
+    "halves": [
+     0.32,
+     -0.33
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": true
+   },
+   "mstr": {
+    "co": 0.463,
+    "co_p": 0.0,
+    "pr": -0.016,
+    "pr_p": 0.989,
+    "halves": [
+     0.12,
+     -0.2
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": true
+   },
+   "verdict": "Moves with"
+  },
+  {
+   "factor": "ETH/BTC",
+   "group": "Crypto structure",
+   "signal": "13-week change",
+   "freq": "weekly",
+   "btc": {
+    "co": -0.045,
+    "co_p": 0.796,
+    "pr": -0.171,
+    "pr_p": 0.504,
+    "halves": [
+     0.17,
+     -0.48
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": false
+   },
+   "mstr": {
+    "co": -0.07,
+    "co_p": 0.715,
+    "pr": -0.27,
+    "pr_p": 0.271,
+    "halves": [
+     -0.05,
+     -0.38
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "No reliable link"
+  },
+  {
+   "factor": "Bitcoin dominance",
+   "group": "Crypto structure",
+   "signal": "13-week change",
+   "freq": "weekly",
+   "btc": {
+    "co": 0.321,
+    "co_p": 0.146,
+    "pr": 0.033,
+    "pr_p": 0.905,
+    "halves": [
+     -0.2,
+     0.41
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": false
+   },
+   "mstr": {
+    "co": 0.309,
+    "co_p": 0.195,
+    "pr": 0.174,
+    "pr_p": 0.593,
+    "halves": [
+     -0.03,
+     0.41
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "No reliable link"
+  },
+  {
+   "factor": "Altcoins vs Bitcoin",
+   "group": "Crypto structure",
+   "signal": "13-week change",
+   "freq": "weekly",
+   "btc": {
+    "co": 0.049,
+    "co_p": 0.859,
+    "pr": -0.003,
+    "pr_p": 0.997,
+    "halves": [
+     0.29,
+     -0.36
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": false
+   },
+   "mstr": {
+    "co": 0.007,
+    "co_p": 0.955,
+    "pr": -0.135,
+    "pr_p": 0.499,
+    "halves": [
+     0.1,
+     -0.31
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "No reliable link"
+  },
+  {
+   "factor": "Stablecoin dominance",
+   "group": "Crypto structure",
+   "signal": "share of crypto",
+   "freq": "weekly",
+   "btc": {
+    "co": -0.907,
+    "co_p": 0.0,
+    "pr": 0.252,
+    "pr_p": 0.542,
+    "halves": [
+     0.35,
+     0.33
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "mstr": {
+    "co": -0.769,
+    "co_p": 0.0,
+    "pr": 0.264,
+    "pr_p": 0.701,
+    "halves": [
+     0.45,
+     0.29
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "verdict": "Moves with"
+  },
+  {
+   "factor": "Stablecoin supply",
+   "group": "Crypto structure",
+   "signal": "13-week growth",
+   "freq": "weekly",
+   "btc": {
+    "co": 0.081,
+    "co_p": 0.696,
+    "pr": -0.151,
+    "pr_p": 0.705,
+    "halves": [
+     -0.09,
+     -0.38
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": false
+   },
+   "mstr": {
+    "co": -0.033,
+    "co_p": 0.945,
+    "pr": -0.191,
+    "pr_p": 0.67,
+    "halves": [
+     -0.19,
+     -0.33
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "No reliable link"
+  },
+  {
+   "factor": "10-yr real yield",
+   "group": "Rates and dollar",
+   "signal": "13-week change",
+   "freq": "weekly",
+   "btc": {
+    "co": -0.209,
+    "co_p": 0.215,
+    "pr": -0.011,
+    "pr_p": 0.968,
+    "halves": [
+     -0.04,
+     0.17
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": false
+   },
+   "mstr": {
+    "co": -0.162,
+    "co_p": 0.421,
+    "pr": 0.072,
+    "pr_p": 0.875,
+    "halves": [
+     0.12,
+     0.13
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "No reliable link"
+  },
+  {
+   "factor": "Dollar index",
+   "group": "Rates and dollar",
+   "signal": "13-week change",
+   "freq": "weekly",
+   "btc": {
+    "co": -0.106,
+    "co_p": 0.619,
+    "pr": 0.018,
+    "pr_p": 0.965,
+    "halves": [
+     -0.2,
+     0.31
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": false
+   },
+   "mstr": {
+    "co": -0.064,
+    "co_p": 0.74,
+    "pr": 0.115,
+    "pr_p": 0.535,
+    "halves": [
+     -0.24,
+     0.41
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "No reliable link"
+  },
+  {
+   "factor": "Fed funds rate",
+   "group": "Monetary policy",
+   "signal": "26-week change",
+   "freq": "weekly",
+   "btc": {
+    "co": -0.218,
+    "co_p": 0.407,
+    "pr": 0.29,
+    "pr_p": 0.634,
+    "halves": [
+     0.53,
+     0.27
+    ],
+    "n_fw": 277,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": false
+   },
+   "mstr": {
+    "co": -0.061,
+    "co_p": 0.931,
+    "pr": 0.287,
+    "pr_p": 0.777,
+    "halves": [
+     0.53,
+     0.4
+    ],
+    "n_fw": 277,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "No reliable link"
+  },
+  {
+   "factor": "M2 money supply",
+   "group": "Monetary policy",
+   "signal": "yearly growth",
+   "freq": "weekly",
+   "btc": {
+    "co": 0.387,
+    "co_p": 0.198,
+    "pr": -0.758,
+    "pr_p": 0.0,
+    "halves": [
+     -0.84,
+     -0.47
+    ],
+    "n_fw": 251,
+    "bh": true,
+    "stable": true,
+    "predicts": true,
+    "moves": false
+   },
+   "mstr": {
+    "co": 0.354,
+    "co_p": 0.387,
+    "pr": -0.73,
+    "pr_p": 0.027,
+    "halves": [
+     -0.85,
+     -0.68
+    ],
+    "n_fw": 251,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "Predicts"
+  },
+  {
+   "factor": "Inflation (CPI)",
+   "group": "Economy",
+   "signal": "yearly rate",
+   "freq": "weekly",
+   "btc": {
+    "co": -0.303,
+    "co_p": 0.225,
+    "pr": -0.259,
+    "pr_p": 0.794,
+    "halves": [
+     -0.51,
+     0.16
+    ],
+    "n_fw": 251,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": false
+   },
+   "mstr": {
+    "co": -0.305,
+    "co_p": 0.215,
+    "pr": -0.126,
+    "pr_p": 0.947,
+    "halves": [
+     -0.48,
+     0.4
+    ],
+    "n_fw": 251,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "No reliable link"
+  },
+  {
+   "factor": "Unemployment",
+   "group": "Economy",
+   "signal": "52-week change",
+   "freq": "weekly",
+   "btc": {
+    "co": -0.003,
+    "co_p": 0.993,
+    "pr": 0.506,
+    "pr_p": 0.328,
+    "halves": [
+     0.77,
+     0.52
+    ],
+    "n_fw": 251,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": false
+   },
+   "mstr": {
+    "co": 0.15,
+    "co_p": 0.723,
+    "pr": 0.416,
+    "pr_p": 0.614,
+    "halves": [
+     0.81,
+     0.54
+    ],
+    "n_fw": 251,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "No reliable link"
+  },
+  {
+   "factor": "MVRV (on-chain value)",
+   "group": "Bitcoin itself",
+   "signal": "level",
+   "freq": "weekly",
+   "btc": {
+    "co": 0.84,
+    "co_p": 0.0,
+    "pr": -0.239,
+    "pr_p": 0.484,
+    "halves": [
+     -0.32,
+     -0.2
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "mstr": {
+    "co": 0.704,
+    "co_p": 0.0,
+    "pr": -0.234,
+    "pr_p": 0.572,
+    "halves": [
+     -0.39,
+     -0.17
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "verdict": "Moves with"
+  },
+  {
+   "factor": "Bitcoin drawdown",
+   "group": "Bitcoin itself",
+   "signal": "distance from high",
+   "freq": "weekly",
+   "btc": {
+    "co": 0.914,
+    "co_p": 0.0,
+    "pr": -0.309,
+    "pr_p": 0.604,
+    "halves": [
+     -0.48,
+     -0.45
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "mstr": {
+    "co": 0.787,
+    "co_p": 0.0,
+    "pr": -0.325,
+    "pr_p": 0.632,
+    "halves": [
+     -0.54,
+     -0.45
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "verdict": "Moves with"
+  },
+  {
+   "factor": "Bitcoin momentum",
+   "group": "Bitcoin itself",
+   "signal": "26-week return",
+   "freq": "weekly",
+   "btc": {
+    "co": 1.0,
+    "co_p": 0.0,
+    "pr": 0.07,
+    "pr_p": 0.688,
+    "halves": [
+     0.02,
+     0.15
+    ],
+    "n_fw": 277,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "mstr": {
+    "co": 0.8,
+    "co_p": 0.0,
+    "pr": 0.098,
+    "pr_p": 0.726,
+    "halves": [
+     -0.01,
+     0.25
+    ],
+    "n_fw": 277,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": true
+   },
+   "verdict": "Moves with"
+  },
+  {
+   "factor": "MSTR premium (mNAV)",
+   "group": "Strategy",
+   "signal": "level",
+   "freq": "weekly",
+   "btc": {
+    "co": -0.251,
+    "co_p": 0.094,
+    "pr": 0.388,
+    "pr_p": 0.093,
+    "halves": [
+     0.51,
+     0.31
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": false
+   },
+   "mstr": {
+    "co": 0.344,
+    "co_p": 0.022,
+    "pr": 0.202,
+    "pr_p": 0.404,
+    "halves": [
+     0.19,
+     0.21
+    ],
+    "n_fw": 283,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "verdict": "Moves with"
+  },
+  {
+   "factor": "S&P 500",
+   "group": "Equities",
+   "signal": "3-month return",
+   "freq": "monthly",
+   "btc": {
+    "co": 0.424,
+    "co_p": 0.0,
+    "pr": 0.084,
+    "pr_p": 0.662,
+    "halves": [
+     0.36,
+     -0.37
+    ],
+    "n_fw": 65,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": true
+   },
+   "mstr": {
+    "co": 0.298,
+    "co_p": 0.107,
+    "pr": 0.014,
+    "pr_p": 0.929,
+    "halves": [
+     0.23,
+     -0.19
+    ],
+    "n_fw": 65,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "Moves with"
+  },
+  {
+   "factor": "Fed net liquidity",
+   "group": "Monetary policy",
+   "signal": "3-month change",
+   "freq": "monthly",
+   "btc": {
+    "co": 0.395,
+    "co_p": 0.013,
+    "pr": 0.221,
+    "pr_p": 0.456,
+    "halves": [
+     0.26,
+     0.24
+    ],
+    "n_fw": 65,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "mstr": {
+    "co": 0.226,
+    "co_p": 0.139,
+    "pr": 0.097,
+    "pr_p": 0.742,
+    "halves": [
+     0.15,
+     0.11
+    ],
+    "n_fw": 65,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "Moves with"
+  },
+  {
+   "factor": "Financial conditions",
+   "group": "Monetary policy",
+   "signal": "NFCI level",
+   "freq": "monthly",
+   "btc": {
+    "co": -0.391,
+    "co_p": 0.0,
+    "pr": 0.377,
+    "pr_p": 0.373,
+    "halves": [
+     0.33,
+     0.82
+    ],
+    "n_fw": 65,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "mstr": {
+    "co": -0.305,
+    "co_p": 0.105,
+    "pr": 0.455,
+    "pr_p": 0.443,
+    "halves": [
+     0.5,
+     0.8
+    ],
+    "n_fw": 65,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": false
+   },
+   "verdict": "Moves with"
+  },
+  {
+   "factor": "Spot ETF flows",
+   "group": "Flows",
+   "signal": "monthly net flow",
+   "freq": "monthly",
+   "btc": {
+    "co": 0.624,
+    "co_p": 0.0,
+    "pr": 0.041,
+    "pr_p": 0.741,
+    "halves": [
+     -0.35,
+     -0.07
+    ],
+    "n_fw": 29,
+    "bh": false,
+    "stable": false,
+    "predicts": false,
+    "moves": true
+   },
+   "mstr": {
+    "co": 0.586,
+    "co_p": 0.0,
+    "pr": -0.043,
+    "pr_p": 0.967,
+    "halves": [
+     -0.37,
+     -0.42
+    ],
+    "n_fw": 29,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "verdict": "Moves with"
+  },
+  {
+   "factor": "Coinbase (COIN)",
+   "group": "Equities",
+   "signal": "3-month return, since Dec 2024",
+   "freq": "monthly",
+   "btc": {
+    "co": 0.842,
+    "co_p": 0.0,
+    "pr": -0.391,
+    "pr_p": 0.444,
+    "halves": [
+     -0.57,
+     -0.05
+    ],
+    "n_fw": 15,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "mstr": {
+    "co": 0.636,
+    "co_p": 0.0,
+    "pr": -0.657,
+    "pr_p": 0.115,
+    "halves": [
+     -0.77,
+     -0.12
+    ],
+    "n_fw": 15,
+    "bh": false,
+    "stable": true,
+    "predicts": false,
+    "moves": true
+   },
+   "verdict": "Moves with"
+  }
+ ],
+ "premium_contest": [
+  {
+   "spec": "Current: drawdown + regime",
+   "oos_rmse": 0.2291,
+   "oos_mae": 0.1874,
+   "through": "2026-11-27",
+   "r2_full": 0.583,
+   "extra_p": null,
+   "extra_coef": null,
+   "base_rmse_same_window": 0.2291,
+   "vs_current": 0.0
+  },
+  {
+   "spec": "+ BTC Yield, 26 weeks",
+   "oos_rmse": 0.2376,
+   "oos_mae": 0.1954,
+   "through": "2026-11-27",
+   "r2_full": 0.59,
+   "extra_p": 0.53,
+   "extra_coef": 0.168,
+   "base_rmse_same_window": 0.2291,
+   "vs_current": 3.7
+  },
+  {
+   "spec": "+ premium 26 weeks ago",
+   "oos_rmse": 0.2372,
+   "oos_mae": 0.1944,
+   "through": "2026-11-27",
+   "r2_full": 0.586,
+   "extra_p": 0.588,
+   "extra_coef": 0.062,
+   "base_rmse_same_window": 0.2291,
+   "vs_current": 3.5
+  },
+  {
+   "spec": "+ Bitcoin momentum",
+   "oos_rmse": 0.2356,
+   "oos_mae": 0.1959,
+   "through": "2026-11-27",
+   "r2_full": 0.584,
+   "extra_p": 0.778,
+   "extra_coef": -0.031,
+   "base_rmse_same_window": 0.2291,
+   "vs_current": 2.8
+  },
+  {
+   "spec": "+ issuance pace",
+   "oos_rmse": 0.2304,
+   "oos_mae": 0.1873,
+   "through": "2026-11-27",
+   "r2_full": 0.588,
+   "extra_p": 0.426,
+   "extra_coef": 0.475,
+   "base_rmse_same_window": 0.2291,
+   "vs_current": 0.6
+  },
+  {
+   "spec": "+ Bitcoin volatility",
+   "oos_rmse": 0.2419,
+   "oos_mae": 0.2046,
+   "through": "2026-11-27",
+   "r2_full": 0.587,
+   "extra_p": 0.383,
+   "extra_coef": -0.148,
+   "base_rmse_same_window": 0.2291,
+   "vs_current": 5.6
+  },
+  {
+   "spec": "+ Nasdaq momentum",
+   "oos_rmse": 0.2596,
+   "oos_mae": 0.2136,
+   "through": "2026-11-27",
+   "r2_full": 0.583,
+   "extra_p": 0.988,
+   "extra_coef": 0.005,
+   "base_rmse_same_window": 0.2291,
+   "vs_current": 13.3
+  },
+  {
+   "spec": "+ stablecoin dominance (to May 2026)",
+   "oos_rmse": 0.2557,
+   "oos_mae": 0.2056,
+   "through": "2026-05-29",
+   "r2_full": 0.553,
+   "extra_p": 0.298,
+   "extra_coef": 2.148,
+   "base_rmse_same_window": 0.2366,
+   "vs_current": 8.1
+  },
+  {
+   "spec": "+ Bitcoin dominance (to May 2026)",
+   "oos_rmse": 0.2175,
+   "oos_mae": 0.1777,
+   "through": "2026-05-29",
+   "r2_full": 0.596,
+   "extra_p": 0.011,
+   "extra_coef": 1.797,
+   "base_rmse_same_window": 0.2366,
+   "vs_current": -8.1
+  },
+  {
+   "spec": "Momentum instead of drawdown",
+   "oos_rmse": 0.3421,
+   "oos_mae": 0.2803,
+   "through": "2026-11-27",
+   "r2_full": 0.229,
+   "extra_p": null,
+   "extra_coef": null,
+   "base_rmse_same_window": 0.2291,
+   "vs_current": 49.3
+  }
+ ],
+ "triangulation": {
+  "cycle_gain": [
+   158609,
+   188938,
+   207493
+  ],
+  "trend": [
+   174299,
+   202578,
+   239216
+  ],
+  "mvrv": [
+   187263,
+   209735,
+   229709
+  ],
+  "trend_now": 156205,
+  "trend_2029": 362307,
+  "top_ratios": [
+   11.44,
+   6.39,
+   2.9,
+   1.18
+  ],
+  "gain_decay": [
+   0.54,
+   0.67,
+   0.67
+  ],
+  "mv_tops": [
+   5.06,
+   4.25,
+   2.72,
+   2.29
+  ],
+  "realized_now": 54165,
+  "realized_2029": 109032,
+  "low_mvrv": [
+   40624,
+   44415,
+   48748
+  ],
+  "low_dd": [
+   37859,
+   47955,
+   56789
+  ],
+  "mv_lows": [
+   0.56,
+   0.69,
+   0.75
+  ],
+  "now_vs_trend": 0.34,
+  "low_now": 53800
+ },
+ "crypto_structure_last": {
+  "btc_dom": 0.6755,
+  "stable_dom": 0.1187,
+  "alt_btc": 0.3046,
+  "stable_sup": 269693510156.6701
+ },
+ "crypto_structure_asof": "2026-05-29"
+}

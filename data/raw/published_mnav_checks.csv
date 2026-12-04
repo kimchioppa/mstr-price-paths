@@ -1,0 +1,9 @@
+date,metric,value,source
+2024-11-20,equity_mnav,3.3,MarketVector (mcap 106.5B vs BTC NAV)
+2025-05-15,ev_mnav,1.8,DL News (premium hit 1.8x in May 2025)
+2026-05-15,ev_mnav,1.27,Strategy FWP (May 18 2026)
+2026-08-21,ev_mnav,1.01,Strategy FWP Aug 23 2026
+2026-10-29,ev_mnav,1.15,Q3-26 earnings call
+2026-11-02,ev_mnav,1.08,sec-api computed
+2026-11-20,ev_mnav,0.97,CoinStats / Strategy metrics
+2026-06-26,ev_mnav,0.99,The Block (dipped below 1)

@@ -1,0 +1,28 @@
+22:28:19 stage base
+22:29:10 base simulated 50.9 s
+22:30:00 three paths [321, 848, 2022]
+22:30:01 base saved {'btc_top': 242472.078125, 'mstr_top': 848.4716720581055, 'mstr_peak': 1065.4447021484375, 'mstr_low': 80.4820728302002, 'mstr_2028': 444.886962890625, 'mstr_end': 535.195068359375, 'mnav_top': 1.4653668403625488, 'p_half': 0.060938, 'p_beat_end': 0.876033, 'btc_low': 58290.1015625}
+22:30:01 stage scen
+22:30:02 scenario Base 400000 848.154296875
+22:30:08 scenario Easy money, risk-on 100000 1055.8714065551758
+22:30:13 scenario Tight money, equity bear 100000 691.38427734375
+22:30:19 scenario Premium reset 100000 1221.1229248046875
+22:30:24 scenario Premium impaired 100000 630.3237686157227
+22:30:30 scenario Early recovery 100000 1056.4944915771484
+22:30:35 scenario Capitulation first 100000 585.5207977294922
+22:30:44 mix {'btc_top': 243790.734375, 'mstr_top': 846.0973892211914, 'mstr_peak': 1065.9715576171875, 'mstr_low': 79.18954467773438, 'mstr_2028': 438.3239440917969, 'mstr_end': 537.595703125, 'mnav_top': 1.4572319984436035, 'p_half': 0.110893, 'p_beat_end': 0.857456, 'btc_low': 57825.0390625}
+22:30:44 stage sens
+22:31:06 swing Bitcoin model {'low': 736, 'high': 1061}
+22:31:22 swing Premium level {'low': 637, 'high': 1216}
+22:31:36 swing Cycle size {'low': 804, 'high': 914}
+22:31:49 swing Narrowing {'low': 848, 'high': 861}
+22:32:04 swing Random-walk drift {'low': 831, 'high': 870}
+22:32:19 swing Bitcoin volatility {'low': 862, 'high': 831}
+22:32:34 swing Stock issuance {'low': 950, 'high': 799}
+22:32:49 swing STRC pace {'low': 833, 'high': 879}
+22:33:04 swing Preferred dividend {'low': 847, 'high': 852}
+22:33:12 swing 2027 equity bear {'low': 718}
+22:33:19 swing Nasdaq-100 exit {'low': 838}
+22:33:27 swing Defensive stock sales {'low': 873}
+22:33:27 stage assemble
+22:33:27 v6.json 176 KB; total paths 7000000

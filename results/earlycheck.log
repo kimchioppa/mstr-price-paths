@@ -1,0 +1,30 @@
+chosen {'lam': 0.5, 'k': 0.8, 'c1': -111.7, 'c2': -53.6, 'total': -165.3, 'cov90': [0.91, 1.0], 'w': [np.float64(0.292), np.float64(0.167), np.float64(0.542)]}
+   {'lam': 0.25, 'k': 0.8, 'total': -164.8, 'cov90': [0.84, 1.0], 'ok': False, 'w': [np.float64(0.271), np.float64(0.083), np.float64(0.646)]}
+   {'lam': 0.5, 'k': 0.8, 'total': -165.3, 'cov90': [0.91, 1.0], 'ok': True, 'w': [np.float64(0.292), np.float64(0.167), np.float64(0.542)]}
+   {'lam': 0.25, 'k': 0.85, 'total': -167.0, 'cov90': [0.85, 1.0], 'ok': False, 'w': [np.float64(0.271), np.float64(0.083), np.float64(0.646)]}
+   {'lam': 0.75, 'k': 0.8, 'total': -168.5, 'cov90': [0.92, 0.99], 'ok': True, 'w': [np.float64(0.312), np.float64(0.25), np.float64(0.438)]}
+   {'lam': 0.0, 'k': 0.85, 'total': -168.9, 'cov90': [0.75, 1.0], 'ok': False, 'w': [np.float64(0.25), np.float64(0.0), np.float64(0.75)]}
+   {'lam': 0.5, 'k': 0.85, 'total': -169.1, 'cov90': [0.91, 1.0], 'ok': True, 'w': [np.float64(0.292), np.float64(0.167), np.float64(0.542)]}
+   {'lam': 0.0, 'k': 0.9, 'total': -169.2, 'cov90': [0.81, 1.0], 'ok': False, 'w': [np.float64(0.25), np.float64(0.0), np.float64(0.75)]}
+   {'lam': 0.0, 'k': 0.8, 'total': -169.6, 'cov90': [0.71, 1.0], 'ok': False, 'w': [np.float64(0.25), np.float64(0.0), np.float64(0.75)]}
+today {"chosen": {"lam": 0.5, "k": 0.8, "c1": -111.7, "c2": -53.6, "total": -165.3, "cov90": [0.91, 1.0], "pit_by_h": {"26": 0.43, "52": 0.52, "78": 0.6, "104": 0.7, "130": 0.74, "156": 0.62}, "w": [0.292, 0.167, 0.542]}, "trend_single": {"cycle0": -185.5, "cycle1": -111.1, "cycle2": -49.8}}
+chosen {'lam': 0.5, 'k': 0.8, 'c1': -111.9, 'c2': -53.9, 'total': -165.8, 'cov90': [0.91, 0.99], 'w': [np.float64(0.292), np.float64(0.167), np.float64(0.542)]}
+   {'lam': 0.25, 'k': 0.8, 'total': -165.3, 'cov90': [0.84, 0.99], 'ok': False, 'w': [np.float64(0.271), np.float64(0.083), np.float64(0.646)]}
+   {'lam': 0.5, 'k': 0.8, 'total': -165.8, 'cov90': [0.91, 0.99], 'ok': True, 'w': [np.float64(0.292), np.float64(0.167), np.float64(0.542)]}
+   {'lam': 0.25, 'k': 0.85, 'total': -167.4, 'cov90': [0.85, 1.0], 'ok': False, 'w': [np.float64(0.271), np.float64(0.083), np.float64(0.646)]}
+   {'lam': 0.75, 'k': 0.8, 'total': -169.0, 'cov90': [0.93, 0.99], 'ok': True, 'w': [np.float64(0.312), np.float64(0.25), np.float64(0.438)]}
+   {'lam': 0.0, 'k': 0.85, 'total': -169.3, 'cov90': [0.75, 1.0], 'ok': False, 'w': [np.float64(0.25), np.float64(0.0), np.float64(0.75)]}
+   {'lam': 0.0, 'k': 0.9, 'total': -169.5, 'cov90': [0.81, 1.0], 'ok': False, 'w': [np.float64(0.25), np.float64(0.0), np.float64(0.75)]}
+   {'lam': 0.5, 'k': 0.85, 'total': -169.5, 'cov90': [0.91, 1.0], 'ok': True, 'w': [np.float64(0.292), np.float64(0.167), np.float64(0.542)]}
+   {'lam': 0.0, 'k': 0.8, 'total': -170.0, 'cov90': [0.71, 1.0], 'ok': False, 'w': [np.float64(0.25), np.float64(0.0), np.float64(0.75)]}
+half-life 1 yr, first 6 months {"chosen": {"lam": 0.5, "k": 0.8, "c1": -111.9, "c2": -53.9, "total": -165.8, "cov90": [0.91, 0.99], "pit_by_h": {"26": 0.44, "52": 0.53, "78": 0.6, "104": 0.7, "130": 0.74, "156": 0.62}, "w": [0.292, 0.167, 0.542]}, "trend_single": {"cycle0": -180.3, "cycle1": -111.1, "cycle2": -49.3}}
+chosen {'lam': 0.5, 'k': 0.8, 'c1': -111.9, 'c2': -54.8, 'total': -166.7, 'cov90': [0.91, 0.99], 'w': [np.float64(0.292), np.float64(0.167), np.float64(0.542)]}
+   {'lam': 0.25, 'k': 0.8, 'total': -166.2, 'cov90': [0.84, 0.99], 'ok': False, 'w': [np.float64(0.271), np.float64(0.083), np.float64(0.646)]}
+   {'lam': 0.5, 'k': 0.8, 'total': -166.7, 'cov90': [0.91, 0.99], 'ok': True, 'w': [np.float64(0.292), np.float64(0.167), np.float64(0.542)]}
+   {'lam': 0.25, 'k': 0.85, 'total': -168.3, 'cov90': [0.85, 1.0], 'ok': False, 'w': [np.float64(0.271), np.float64(0.083), np.float64(0.646)]}
+   {'lam': 0.75, 'k': 0.8, 'total': -170.0, 'cov90': [0.93, 0.99], 'ok': True, 'w': [np.float64(0.312), np.float64(0.25), np.float64(0.438)]}
+   {'lam': 0.0, 'k': 0.85, 'total': -170.1, 'cov90': [0.75, 1.0], 'ok': False, 'w': [np.float64(0.25), np.float64(0.0), np.float64(0.75)]}
+   {'lam': 0.0, 'k': 0.9, 'total': -170.3, 'cov90': [0.79, 1.0], 'ok': False, 'w': [np.float64(0.25), np.float64(0.0), np.float64(0.75)]}
+   {'lam': 0.5, 'k': 0.85, 'total': -170.4, 'cov90': [0.91, 1.0], 'ok': True, 'w': [np.float64(0.292), np.float64(0.167), np.float64(0.542)]}
+   {'lam': 0.0, 'k': 0.8, 'total': -170.9, 'cov90': [0.7, 1.0], 'ok': False, 'w': [np.float64(0.25), np.float64(0.0), np.float64(0.75)]}
+half-life 1 yr, first year {"chosen": {"lam": 0.5, "k": 0.8, "c1": -111.9, "c2": -54.8, "total": -166.7, "cov90": [0.91, 0.99], "pit_by_h": {"26": 0.44, "52": 0.54, "78": 0.61, "104": 0.71, "130": 0.75, "156": 0.62}, "w": [0.292, 0.167, 0.542]}, "trend_single": {"cycle0": -175.6, "cycle1": -111.0, "cycle2": -50.6}}
